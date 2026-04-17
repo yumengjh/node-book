@@ -1,0 +1,22 @@
+{
+  "name": "yu-node-book",
+  "private": true,
+  "scripts": {
+    "docs:dev": "vitepress dev docs",
+    "docs:build": "vitepress build docs",
+    "docs:preview": "vitepress preview docs"
+  },
+  "devDependencies": {
+    "vitepress": "^1"
+  },
+  "version": "1.0.0",
+  "description": "你是一名资深 Node.js 教程作者、后端工程师、全栈开发导师，现在请你为**前端初级到中级开发者**编写一套 **Node.js 从入门到进阶再到实战** 的系统教程。",
+  "main": "index.js",
+  "directories": {
+    "doc": "docs"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "packageManager": "pnpm@10.19.0+sha512.c9fc7236e92adf5c8af42fd5bf1612df99c2ceb62f27047032f4720b33f8eacdde311865e91c411f2774f618d82f320808ecb51718bfa82c060c4ba7c76a32b8"
+}
